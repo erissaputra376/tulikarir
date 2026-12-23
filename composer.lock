@@ -1,0 +1,1826 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "567db2f9119a0673370c3636210a331e",
+    "packages": [
+        {
+            "name": "brick/math",
+            "version": "0.11.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/brick/math/zip/refs/tags/0.11.0",
+                "reference": "0.11.0"
+            },
+            "require": {
+                "php": "^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Brick\\Math\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "carbonphp/carbon-doctrine-types",
+            "version": "2.1.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/CarbonPHP/carbon-doctrine-types/zip/refs/tags/2.1.1",
+                "reference": "2.1.1"
+            },
+            "require": {
+                "php": "^7.4 || ^8.0"
+            },
+            "conflict": {
+                "doctrine/dbal": "<3.7.0 || >=4.0.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Carbon\\Doctrine\\": "src/Carbon/Doctrine/"
+                }
+            }
+        },
+        {
+            "name": "dflydev/dot-access-data",
+            "version": "3.0.3",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/dflydev/dflydev-dot-access-data/zip/refs/tags/v3.0.3",
+                "reference": "v3.0.3"
+            },
+            "require": {
+                "php": "^7.1 || ^8.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Dflydev\\DotAccessData\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "doctrine/deprecations",
+            "version": "1.2.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/doctrine/deprecations/zip/refs/tags/1.2.0",
+                "reference": "1.2.0"
+            },
+            "require": {
+                "php": "^7.4 || ^8.0"
+            },
+            "conflict": {
+                "phpunit/phpunit": "<=7.5 || >=14"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Doctrine\\Deprecations\\": "src"
+                }
+            }
+        },
+        {
+            "name": "doctrine/inflector",
+            "version": "2.1.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/doctrine/inflector/zip/refs/tags/2.1.1",
+                "reference": "2.1.1"
+            },
+            "require": {
+                "php": "^7.2 || ^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Doctrine\\Inflector\\": "src"
+                }
+            }
+        },
+        {
+            "name": "doctrine/lexer",
+            "version": "2.1.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/doctrine/lexer/zip/refs/tags/2.1.1",
+                "reference": "2.1.1"
+            },
+            "require": {
+                "doctrine/deprecations": "^1.0",
+                "php": "^7.1 || ^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Doctrine\\Common\\Lexer\\": "src"
+                }
+            }
+        },
+        {
+            "name": "dragonmantank/cron-expression",
+            "version": "3.5.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/dragonmantank/cron-expression/zip/refs/tags/v3.5.0",
+                "reference": "v3.5.0"
+            },
+            "require": {
+                "php": "^7.2|^8.0"
+            },
+            "replace": {
+                "mtdowling/cron-expression": "^1.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Cron\\": "src/Cron/"
+                }
+            }
+        },
+        {
+            "name": "egulias/email-validator",
+            "version": "3.2.6",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/egulias/EmailValidator/zip/refs/tags/3.2.6",
+                "reference": "3.2.6"
+            },
+            "require": {
+                "doctrine/lexer": "^1.2|^2",
+                "php": ">=7.2",
+                "symfony/polyfill-intl-idn": "^1.15"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.0.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Egulias\\EmailValidator\\": "src"
+                }
+            }
+        },
+        {
+            "name": "fruitcake/php-cors",
+            "version": "1.3.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/fruitcake/php-cors/zip/refs/tags/v1.3.0",
+                "reference": "v1.3.0"
+            },
+            "require": {
+                "php": "^7.4|^8.0",
+                "symfony/http-foundation": "^4.4|^5.4|^6|^7"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.2-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Fruitcake\\Cors\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "graham-campbell/result-type",
+            "version": "1.2.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/GrahamCampbell/Result-Type/zip/refs/tags/v1.2.0",
+                "reference": "v1.2.0"
+            },
+            "require": {
+                "php": "^7.2.5 || ^8.0",
+                "phpoption/phpoption": "^1.10"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "GrahamCampbell\\ResultType\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "guzzlehttp/uri-template",
+            "version": "1.0.11",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/guzzle/uri-template/zip/refs/tags/v1.0.11",
+                "reference": "v1.0.11"
+            },
+            "require": {
+                "php": "^7.2.5 || ^8.0",
+                "symfony/polyfill-php80": "^1.25"
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "GuzzleHttp\\UriTemplate\\": "src"
+                }
+            }
+        },
+        {
+            "name": "laravel/framework",
+            "version": "9.52.24",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/laravel/framework/zip/refs/tags/v9.52.24",
+                "reference": "v9.52.24"
+            },
+            "require": {
+                "brick/math": "^0.9.3|^0.10.2|^0.11",
+                "doctrine/inflector": "^2.0.5",
+                "dragonmantank/cron-expression": "^3.3.2",
+                "egulias/email-validator": "^3.2.1|^4.0",
+                "ext-ctype": "*",
+                "ext-filter": "*",
+                "ext-hash": "*",
+                "ext-mbstring": "*",
+                "ext-openssl": "*",
+                "ext-session": "*",
+                "ext-tokenizer": "*",
+                "fruitcake/php-cors": "^1.2",
+                "guzzlehttp/uri-template": "^1.0",
+                "laravel/serializable-closure": "^1.2.2",
+                "league/commonmark": "^2.2.1",
+                "league/flysystem": "^3.8.0",
+                "monolog/monolog": "^2.0",
+                "nesbot/carbon": "^2.62.1",
+                "nunomaduro/termwind": "^1.13",
+                "php": "^8.0.2",
+                "psr/container": "^1.1.1|^2.0.1",
+                "psr/log": "^1.0|^2.0|^3.0",
+                "psr/simple-cache": "^1.0|^2.0|^3.0",
+                "ramsey/uuid": "^4.7",
+                "symfony/console": "^6.0.9",
+                "symfony/error-handler": "^6.0",
+                "symfony/finder": "^6.0",
+                "symfony/http-foundation": "^6.0",
+                "symfony/http-kernel": "^6.0",
+                "symfony/mailer": "^6.0",
+                "symfony/mime": "^6.0",
+                "symfony/process": "^6.0",
+                "symfony/routing": "^6.0",
+                "symfony/uid": "^6.0",
+                "symfony/var-dumper": "^6.0",
+                "tijsverkoyen/css-to-inline-styles": "^2.2.5",
+                "vlucas/phpdotenv": "^5.4.1",
+                "voku/portable-ascii": "^2.0"
+            },
+            "conflict": {
+                "tightenco/collect": "<5.5.33"
+            },
+            "provide": {
+                "psr/container-implementation": "1.1|2.0",
+                "psr/simple-cache-implementation": "1.0|2.0|3.0"
+            },
+            "replace": {
+                "illuminate/auth": "self.version",
+                "illuminate/broadcasting": "self.version",
+                "illuminate/bus": "self.version",
+                "illuminate/cache": "self.version",
+                "illuminate/collections": "self.version",
+                "illuminate/conditionable": "self.version",
+                "illuminate/config": "self.version",
+                "illuminate/console": "self.version",
+                "illuminate/container": "self.version",
+                "illuminate/contracts": "self.version",
+                "illuminate/cookie": "self.version",
+                "illuminate/database": "self.version",
+                "illuminate/encryption": "self.version",
+                "illuminate/events": "self.version",
+                "illuminate/filesystem": "self.version",
+                "illuminate/hashing": "self.version",
+                "illuminate/http": "self.version",
+                "illuminate/log": "self.version",
+                "illuminate/macroable": "self.version",
+                "illuminate/mail": "self.version",
+                "illuminate/notifications": "self.version",
+                "illuminate/pagination": "self.version",
+                "illuminate/pipeline": "self.version",
+                "illuminate/queue": "self.version",
+                "illuminate/redis": "self.version",
+                "illuminate/routing": "self.version",
+                "illuminate/session": "self.version",
+                "illuminate/support": "self.version",
+                "illuminate/testing": "self.version",
+                "illuminate/translation": "self.version",
+                "illuminate/validation": "self.version",
+                "illuminate/view": "self.version"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "9.x-dev"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "src/Illuminate/Collections/helpers.php",
+                    "src/Illuminate/Events/functions.php",
+                    "src/Illuminate/Foundation/helpers.php",
+                    "src/Illuminate/Support/helpers.php"
+                ],
+                "psr-4": {
+                    "Illuminate\\": "src/Illuminate/",
+                    "Illuminate\\Support\\": [
+                        "src/Illuminate/Macroable/",
+                        "src/Illuminate/Collections/",
+                        "src/Illuminate/Conditionable/"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "laravel/serializable-closure",
+            "version": "1.3.7",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/laravel/serializable-closure/zip/refs/tags/v1.3.7",
+                "reference": "v1.3.7"
+            },
+            "require": {
+                "php": "^7.3|^8.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Laravel\\SerializableClosure\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "laravel/tinker",
+            "version": "2.11.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/laravel/tinker/zip/refs/tags/v2.11.1",
+                "reference": "v2.11.1"
+            },
+            "require": {
+                "illuminate/console": "^6.0|^7.0|^8.0|^9.0|^10.0|^11.0|^12.0",
+                "illuminate/contracts": "^6.0|^7.0|^8.0|^9.0|^10.0|^11.0|^12.0",
+                "illuminate/support": "^6.0|^7.0|^8.0|^9.0|^10.0|^11.0|^12.0",
+                "php": "^7.2.5|^8.0",
+                "psy/psysh": "^0.11.1|^0.12.0",
+                "symfony/var-dumper": "^4.3.4|^5.0|^6.0|^7.0|^8.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Laravel\\Tinker\\TinkerServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Laravel\\Tinker\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "league/commonmark",
+            "version": "2.11.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/thephpleague/commonmark/zip/refs/tags/2.11.1",
+                "reference": "2.11.1"
+            },
+            "require": {
+                "ext-mbstring": "*",
+                "league/config": "^1.1.1",
+                "php": "^7.4 || ^8.0",
+                "psr/event-dispatcher": "^1.0",
+                "symfony/deprecation-contracts": "^2.1 || ^3.0",
+                "symfony/polyfill-php80": "^1.16"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "2.12-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "League\\CommonMark\\": "src"
+                }
+            }
+        },
+        {
+            "name": "league/config",
+            "version": "1.2.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/thephpleague/config/zip/refs/tags/v1.2.0",
+                "reference": "v1.2.0"
+            },
+            "require": {
+                "dflydev/dot-access-data": "^3.0.1",
+                "nette/schema": "^1.2",
+                "php": "^7.4 || ^8.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "1.2-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "League\\Config\\": "src"
+                }
+            }
+        },
+        {
+            "name": "league/flysystem",
+            "version": "3.36.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/thephpleague/flysystem/zip/refs/tags/3.36.0",
+                "reference": "3.36.0"
+            },
+            "require": {
+                "league/flysystem-local": "^3.0.0",
+                "league/mime-type-detection": "^1.0.0",
+                "php": "^8.0.2"
+            },
+            "conflict": {
+                "async-aws/core": "<1.19.0",
+                "async-aws/s3": "<1.14.0",
+                "aws/aws-sdk-php": "3.209.31 || 3.210.0",
+                "guzzlehttp/guzzle": "<7.0",
+                "guzzlehttp/ringphp": "<1.1.1",
+                "phpseclib/phpseclib": "3.0.15",
+                "symfony/http-client": "<5.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "League\\Flysystem\\": "src"
+                }
+            }
+        },
+        {
+            "name": "league/flysystem-local",
+            "version": "3.35.3",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/thephpleague/flysystem-local/zip/refs/tags/3.35.3",
+                "reference": "3.35.3"
+            },
+            "require": {
+                "ext-fileinfo": "*",
+                "league/flysystem": "^3.0.0",
+                "league/mime-type-detection": "^1.0.0",
+                "php": "^8.0.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "League\\Flysystem\\Local\\": ""
+                }
+            }
+        },
+        {
+            "name": "league/mime-type-detection",
+            "version": "1.17.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/thephpleague/mime-type-detection/zip/refs/tags/1.17.0",
+                "reference": "1.17.0"
+            },
+            "require": {
+                "ext-fileinfo": "*",
+                "php": "^7.4 || ^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "League\\MimeTypeDetection\\": "src"
+                }
+            }
+        },
+        {
+            "name": "monolog/monolog",
+            "version": "2.11.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/Seldaek/monolog/zip/refs/tags/2.11.1",
+                "reference": "2.11.1"
+            },
+            "require": {
+                "php": ">=7.2",
+                "psr/log": "^1.0.1 || ^2.0 || ^3.0"
+            },
+            "provide": {
+                "psr/log-implementation": "1.0.0 || 2.0.0 || 3.0.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Monolog\\": "src/Monolog"
+                }
+            }
+        },
+        {
+            "name": "nesbot/carbon",
+            "version": "2.73.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/CarbonPHP/carbon/zip/refs/tags/2.73.0",
+                "reference": "2.73.0"
+            },
+            "require": {
+                "carbonphp/carbon-doctrine-types": "*",
+                "ext-json": "*",
+                "php": "^7.1.8 || ^8.0",
+                "psr/clock": "^1.0",
+                "symfony/polyfill-mbstring": "^1.0",
+                "symfony/polyfill-php80": "^1.16",
+                "symfony/translation": "^3.4 || ^4.0 || ^5.0 || ^6.0"
+            },
+            "provide": {
+                "psr/clock-implementation": "1.0"
+            },
+            "bin": [
+                "bin/carbon"
+            ],
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.x-dev",
+                    "dev-2.x": "2.x-dev"
+                },
+                "laravel": {
+                    "providers": [
+                        "Carbon\\Laravel\\ServiceProvider"
+                    ]
+                },
+                "phpstan": {
+                    "includes": [
+                        "extension.neon"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Carbon\\": "src/Carbon/"
+                }
+            }
+        },
+        {
+            "name": "nette/schema",
+            "version": "1.2.5",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/nette/schema/zip/refs/tags/v1.2.5",
+                "reference": "v1.2.5"
+            },
+            "require": {
+                "nette/utils": "^2.5.7 || ^3.1.5 ||  ^4.0",
+                "php": "7.1 - 8.3"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.2-dev"
+                }
+            },
+            "autoload": {
+                "classmap": [
+                    "src/"
+                ]
+            }
+        },
+        {
+            "name": "nette/utils",
+            "version": "4.0.11",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/nette/utils/zip/refs/tags/v4.0.11",
+                "reference": "v4.0.11"
+            },
+            "require": {
+                "php": "8.0 - 8.6"
+            },
+            "conflict": {
+                "nette/finder": "<3",
+                "nette/schema": "<1.2.2"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "4.0-dev"
+                }
+            },
+            "autoload": {
+                "classmap": [
+                    "src/"
+                ],
+                "psr-4": {
+                    "Nette\\": "src"
+                }
+            }
+        },
+        {
+            "name": "nikic/php-parser",
+            "version": "5.10.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/nikic/PHP-Parser/zip/refs/tags/v5.10.0",
+                "reference": "v5.10.0"
+            },
+            "require": {
+                "ext-json": "*",
+                "ext-tokenizer": "*",
+                "php": ">=7.4"
+            },
+            "bin": [
+                "bin/php-parse"
+            ],
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "5.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "PhpParser\\": "lib/PhpParser"
+                }
+            }
+        },
+        {
+            "name": "nunomaduro/termwind",
+            "version": "1.15.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/nunomaduro/termwind/zip/refs/tags/v1.15.1",
+                "reference": "v1.15.1"
+            },
+            "require": {
+                "ext-mbstring": "*",
+                "php": "^8.0",
+                "symfony/console": "^5.3.0|^6.0.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Termwind\\Laravel\\TermwindServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Termwind\\": "src/"
+                },
+                "files": [
+                    "src/Functions.php"
+                ]
+            }
+        },
+        {
+            "name": "phpoption/phpoption",
+            "version": "1.10.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/schmittjoh/php-option/zip/refs/tags/1.10.0",
+                "reference": "1.10.0"
+            },
+            "require": {
+                "php": "^7.2.5 || ^8.0"
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                },
+                "branch-alias": {
+                    "dev-master": "1.9-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "PhpOption\\": "src/PhpOption/"
+                }
+            }
+        },
+        {
+            "name": "psr/clock",
+            "version": "1.0.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/php-fig/clock/zip/refs/tags/1.0.0",
+                "reference": "1.0.0"
+            },
+            "require": {
+                "php": "^7.0 || ^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Psr\\Clock\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "psr/container",
+            "version": "2.0.2",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/php-fig/container/zip/refs/tags/2.0.2",
+                "reference": "2.0.2"
+            },
+            "require": {
+                "php": ">=7.4.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.0.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Psr\\Container\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "psr/event-dispatcher",
+            "version": "1.0.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/php-fig/event-dispatcher/zip/refs/tags/1.0.0",
+                "reference": "1.0.0"
+            },
+            "require": {
+                "php": ">=7.2.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.0.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Psr\\EventDispatcher\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "psr/log",
+            "version": "3.0.2",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/php-fig/log/zip/refs/tags/3.0.2",
+                "reference": "3.0.2"
+            },
+            "require": {
+                "php": ">=8.0.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Psr\\Log\\": "src"
+                }
+            }
+        },
+        {
+            "name": "psr/simple-cache",
+            "version": "3.0.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/php-fig/simple-cache/zip/refs/tags/3.0.0",
+                "reference": "3.0.0"
+            },
+            "require": {
+                "php": ">=8.0.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.0.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Psr\\SimpleCache\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "psy/psysh",
+            "version": "0.12.24",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/bobthecow/psysh/zip/refs/tags/v0.12.24",
+                "reference": "v0.12.24"
+            },
+            "require": {
+                "ext-json": "*",
+                "ext-tokenizer": "*",
+                "nikic/php-parser": "^5.0 || ^4.0",
+                "php": "^8.0 || ^7.4",
+                "symfony/console": "^8.0 || ^7.0 || ^6.0 || ^5.0 || ^4.0 || ^3.4",
+                "symfony/var-dumper": "^8.0 || ^7.0 || ^6.0 || ^5.0 || ^4.0 || ^3.4"
+            },
+            "conflict": {
+                "symfony/console": "4.4.37 || 5.3.14 || 5.3.15 || 5.4.3 || 5.4.4 || 6.0.3 || 6.0.4"
+            },
+            "bin": [
+                "bin/psysh"
+            ],
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "0.12.x-dev"
+                },
+                "bamarni-bin": {
+                    "bin-links": false,
+                    "forward-command": false
+                }
+            },
+            "autoload": {
+                "files": [
+                    "src/functions.php"
+                ],
+                "psr-4": {
+                    "Psy\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "ramsey/collection",
+            "version": "1.3.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/ramsey/collection/zip/refs/tags/1.3.0",
+                "reference": "1.3.0"
+            },
+            "require": {
+                "php": "^7.4 || ^8.0",
+                "symfony/polyfill-php81": "^1.23"
+            },
+            "type": "library",
+            "extra": {
+                "captainhook": {
+                    "force-install": true
+                },
+                "ramsey/conventional-commits": {
+                    "configFile": "conventional-commits.json"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Ramsey\\Collection\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "ramsey/uuid",
+            "version": "4.10.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/ramsey/uuid/zip/refs/tags/4.10.0",
+                "reference": "4.10.0"
+            },
+            "require": {
+                "brick/math": "^0.8.16 || ^0.9 || ^0.10 || ^0.11 || ^0.12 || ^0.13 || ^0.14 || ^0.15 || ^0.16 || ^0.17 || ^0.18 || ^0.19 || ^0.20 || ^1.0",
+                "php": "^8.0",
+                "ramsey/collection": "^1.2 || ^2.0"
+            },
+            "replace": {
+                "rhumsaa/uuid": "self.version"
+            },
+            "type": "library",
+            "extra": {
+                "captainhook": {
+                    "force-install": true
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Ramsey\\Uuid\\": "src/"
+                },
+                "files": [
+                    "src/functions.php"
+                ]
+            }
+        },
+        {
+            "name": "symfony/console",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/console/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/polyfill-mbstring": "~1.0",
+                "symfony/service-contracts": "^1.1|^2|^3",
+                "symfony/string": "^5.4|^6.0"
+            },
+            "conflict": {
+                "symfony/dependency-injection": "<5.4",
+                "symfony/dotenv": "<5.4",
+                "symfony/event-dispatcher": "<5.4",
+                "symfony/lock": "<5.4",
+                "symfony/process": "<5.4"
+            },
+            "provide": {
+                "psr/log-implementation": "1.0|2.0|3.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Console\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/css-selector",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/css-selector/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\CssSelector\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/deprecation-contracts",
+            "version": "3.0.2",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/deprecation-contracts/zip/refs/tags/v3.0.2",
+                "reference": "v3.0.2"
+            },
+            "require": {
+                "php": ">=8.0.2"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "3.0-dev"
+                },
+                "thanks": {
+                    "name": "symfony/contracts",
+                    "url": "https://github.com/symfony/contracts"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "function.php"
+                ]
+            }
+        },
+        {
+            "name": "symfony/error-handler",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/error-handler/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "psr/log": "^1|^2|^3",
+                "symfony/var-dumper": "^5.4|^6.0"
+            },
+            "bin": [
+                "Resources/bin/patch-type-declarations"
+            ],
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\ErrorHandler\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/event-dispatcher",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/event-dispatcher/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/event-dispatcher-contracts": "^2|^3"
+            },
+            "conflict": {
+                "symfony/dependency-injection": "<5.4"
+            },
+            "provide": {
+                "psr/event-dispatcher-implementation": "1.0",
+                "symfony/event-dispatcher-implementation": "2.0|3.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\EventDispatcher\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/event-dispatcher-contracts",
+            "version": "3.0.2",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/event-dispatcher-contracts/zip/refs/tags/v3.0.2",
+                "reference": "v3.0.2"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "psr/event-dispatcher": "^1"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "3.0-dev"
+                },
+                "thanks": {
+                    "name": "symfony/contracts",
+                    "url": "https://github.com/symfony/contracts"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Contracts\\EventDispatcher\\": ""
+                }
+            }
+        },
+        {
+            "name": "symfony/finder",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/finder/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Finder\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/http-foundation",
+            "version": "6.0.20",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/http-foundation/zip/refs/tags/v6.0.20",
+                "reference": "v6.0.20"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/deprecation-contracts": "^2.1|^3",
+                "symfony/polyfill-mbstring": "~1.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\HttpFoundation\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/http-kernel",
+            "version": "6.0.20",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/http-kernel/zip/refs/tags/v6.0.20",
+                "reference": "v6.0.20"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "psr/log": "^1|^2|^3",
+                "symfony/error-handler": "^5.4|^6.0",
+                "symfony/event-dispatcher": "^5.4|^6.0",
+                "symfony/http-foundation": "^5.4|^6.0",
+                "symfony/polyfill-ctype": "^1.8"
+            },
+            "conflict": {
+                "symfony/browser-kit": "<5.4",
+                "symfony/cache": "<5.4",
+                "symfony/config": "<5.4",
+                "symfony/console": "<5.4",
+                "symfony/dependency-injection": "<5.4",
+                "symfony/doctrine-bridge": "<5.4",
+                "symfony/form": "<5.4",
+                "symfony/http-client": "<5.4",
+                "symfony/mailer": "<5.4",
+                "symfony/messenger": "<5.4",
+                "symfony/translation": "<5.4",
+                "symfony/twig-bridge": "<5.4",
+                "symfony/validator": "<5.4",
+                "twig/twig": "<2.13"
+            },
+            "provide": {
+                "psr/log-implementation": "1.0|2.0|3.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\HttpKernel\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/mailer",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/mailer/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "egulias/email-validator": "^2.1.10|^3|^4",
+                "php": ">=8.0.2",
+                "psr/event-dispatcher": "^1",
+                "psr/log": "^1|^2|^3",
+                "symfony/event-dispatcher": "^5.4|^6.0",
+                "symfony/mime": "^5.4|^6.0",
+                "symfony/service-contracts": "^1.1|^2|^3"
+            },
+            "conflict": {
+                "symfony/http-kernel": "<5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Mailer\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/mime",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/mime/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/polyfill-intl-idn": "^1.10",
+                "symfony/polyfill-mbstring": "^1.0"
+            },
+            "conflict": {
+                "egulias/email-validator": "~3.0.0",
+                "phpdocumentor/reflection-docblock": "<3.2.2",
+                "phpdocumentor/type-resolver": "<1.4.0",
+                "symfony/mailer": "<5.4",
+                "symfony/serializer": "<5.4.14|>=6.0,<6.0.14|>=6.1,<6.1.6"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Mime\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-ctype",
+            "version": "1.37.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-ctype/zip/refs/tags/v1.37.0",
+                "reference": "v1.37.0"
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "provide": {
+                "ext-ctype": "*"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Ctype\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-intl-grapheme",
+            "version": "1.44.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-intl-grapheme/zip/refs/tags/v1.44.1",
+                "reference": "v1.44.1"
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Intl\\Grapheme\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-intl-idn",
+            "version": "1.43.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-intl-idn/zip/refs/tags/v1.43.0",
+                "reference": "v1.43.0"
+            },
+            "require": {
+                "php": ">=7.2",
+                "symfony/polyfill-intl-normalizer": "^1.10"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Intl\\Idn\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-intl-normalizer",
+            "version": "1.43.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-intl-normalizer/zip/refs/tags/v1.43.0",
+                "reference": "v1.43.0"
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Intl\\Normalizer\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ],
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-mbstring",
+            "version": "1.44.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-mbstring/zip/refs/tags/v1.44.1",
+                "reference": "v1.44.1"
+            },
+            "require": {
+                "ext-iconv": "*",
+                "php": ">=7.2"
+            },
+            "provide": {
+                "ext-mbstring": "*"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Mbstring\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-php80",
+            "version": "1.43.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-php80/zip/refs/tags/v1.43.0",
+                "reference": "v1.43.0"
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php80\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ],
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-php81",
+            "version": "1.38.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-php81/zip/refs/tags/v1.38.1",
+                "reference": "v1.38.1"
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php81\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ],
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            }
+        },
+        {
+            "name": "symfony/polyfill-uuid",
+            "version": "1.43.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/polyfill-uuid/zip/refs/tags/v1.43.0",
+                "reference": "v1.43.0"
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "provide": {
+                "ext-uuid": "*"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "name": "symfony/polyfill",
+                    "url": "https://github.com/symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Uuid\\": ""
+                },
+                "files": [
+                    "bootstrap.php"
+                ]
+            }
+        },
+        {
+            "name": "symfony/process",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/process/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Process\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/routing",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/routing/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2"
+            },
+            "conflict": {
+                "doctrine/annotations": "<1.12",
+                "symfony/config": "<5.4",
+                "symfony/dependency-injection": "<5.4",
+                "symfony/yaml": "<5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Routing\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/service-contracts",
+            "version": "3.0.2",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/service-contracts/zip/refs/tags/v3.0.2",
+                "reference": "v3.0.2"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "psr/container": "^2.0"
+            },
+            "conflict": {
+                "ext-psr": "<1.1|>=2"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "3.0-dev"
+                },
+                "thanks": {
+                    "name": "symfony/contracts",
+                    "url": "https://github.com/symfony/contracts"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Contracts\\Service\\": ""
+                }
+            }
+        },
+        {
+            "name": "symfony/string",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/string/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/polyfill-ctype": "~1.8",
+                "symfony/polyfill-intl-grapheme": "~1.0",
+                "symfony/polyfill-intl-normalizer": "~1.0",
+                "symfony/polyfill-mbstring": "~1.0"
+            },
+            "conflict": {
+                "symfony/translation-contracts": "<2.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\String\\": ""
+                },
+                "files": [
+                    "Resources/functions.php"
+                ],
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/translation",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/translation/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/polyfill-mbstring": "~1.0",
+                "symfony/translation-contracts": "^2.3|^3.0"
+            },
+            "conflict": {
+                "symfony/config": "<5.4",
+                "symfony/console": "<5.4",
+                "symfony/dependency-injection": "<5.4",
+                "symfony/http-kernel": "<5.4",
+                "symfony/twig-bundle": "<5.4",
+                "symfony/yaml": "<5.4"
+            },
+            "provide": {
+                "symfony/translation-implementation": "2.3|3.0"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "Resources/functions.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Component\\Translation\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/translation-contracts",
+            "version": "3.0.2",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/translation-contracts/zip/refs/tags/v3.0.2",
+                "reference": "v3.0.2"
+            },
+            "require": {
+                "php": ">=8.0.2"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "3.0-dev"
+                },
+                "thanks": {
+                    "name": "symfony/contracts",
+                    "url": "https://github.com/symfony/contracts"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Contracts\\Translation\\": ""
+                }
+            }
+        },
+        {
+            "name": "symfony/uid",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/uid/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/polyfill-uuid": "^1.15"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Uid\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "symfony/var-dumper",
+            "version": "6.0.19",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/symfony/var-dumper/zip/refs/tags/v6.0.19",
+                "reference": "v6.0.19"
+            },
+            "require": {
+                "php": ">=8.0.2",
+                "symfony/polyfill-mbstring": "~1.0"
+            },
+            "conflict": {
+                "phpunit/phpunit": "<5.4.3",
+                "symfony/console": "<5.4"
+            },
+            "bin": [
+                "Resources/bin/var-dump-server"
+            ],
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "Resources/functions/dump.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Component\\VarDumper\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            }
+        },
+        {
+            "name": "tijsverkoyen/css-to-inline-styles",
+            "version": "2.4.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/tijsverkoyen/CssToInlineStyles/zip/refs/tags/v2.4.0",
+                "reference": "v2.4.0"
+            },
+            "require": {
+                "ext-dom": "*",
+                "ext-libxml": "*",
+                "php": "^7.4 || ^8.0",
+                "symfony/css-selector": "^5.4 || ^6.0 || ^7.0 || ^8.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "TijsVerkoyen\\CssToInlineStyles\\": "src"
+                }
+            }
+        },
+        {
+            "name": "vlucas/phpdotenv",
+            "version": "5.8.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/phpdotenv/phpdotenv/zip/refs/tags/v5.8.1",
+                "reference": "v5.8.1"
+            },
+            "require": {
+                "ext-pcre": "*",
+                "graham-campbell/result-type": "^1.2",
+                "php": "^7.2.5 || ^8.0",
+                "phpoption/phpoption": "^1.10",
+                "symfony/polyfill-ctype": "^1.26",
+                "symfony/polyfill-mbstring": "^1.26",
+                "symfony/polyfill-php80": "^1.26"
+            },
+            "type": "library",
+            "extra": {
+                "bamarni-bin": {
+                    "bin-links": true,
+                    "forward-command": false
+                },
+                "branch-alias": {
+                    "dev-master": "5.8-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Dotenv\\": "src/"
+                }
+            }
+        },
+        {
+            "name": "voku/portable-ascii",
+            "version": "2.1.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/voku/portable-ascii/zip/refs/tags/2.1.1",
+                "reference": "2.1.1"
+            },
+            "require": {
+                "php": ">=7.1.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "voku\\": "src/voku/"
+                }
+            }
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": true,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.0.2"
+    },
+    "platform-dev": [],
+    "platform-overrides": {
+        "php": "8.0.2"
+    },
+    "plugin-api-version": "2.6.0"
+}
